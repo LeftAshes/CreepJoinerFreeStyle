@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <!-- Missing targets are expected when another patch already removed them or the DLC is inactive. -->
+    <Operation Class="PatchOperationRemove">
+        <xpath>/Defs/CreepJoinerFormKindDef[defName="LeatheryStranger" or defName="CultEscapee"]/bodyTypeGraphicPaths</xpath>
+        <success>Always</success>
+    </Operation>
+    <Operation Class="PatchOperationRemove">
+        <xpath>/Defs/CreepJoinerFormKindDef[defName="LeatheryStranger" or defName="DarkScholar" or defName="TimelessOne" or defName="CultEscapee"]/beardTagFilter</xpath>
+        <success>Always</success>
+    </Operation>
+    <Operation Class="PatchOperationRemove">
+        <xpath>/Defs/CreepJoinerFormKindDef[defName="LeatheryStranger" or defName="DarkScholar" or defName="TimelessOne" or defName="CultEscapee"]/forcedHeadTypes</xpath>
+        <success>Always</success>
+    </Operation>
+    <Operation Class="PatchOperationRemove">
+        <xpath>/Defs/CreepJoinerFormKindDef[defName="Blindhealer"]/forcedHair</xpath>
+        <success>Always</success>
+    </Operation>
+    <Operation Class="PatchOperationRemove">
+        <xpath>/Defs/CreepJoinerFormKindDef[defName="CultEscapee"]/hairTagFilter</xpath>
+        <success>Always</success>
+    </Operation>
+</Patch>

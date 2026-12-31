@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ModMetaData>
+	<name>CreepJoiner Free Style</name>
+	<author>DoTan</author>
+	<packageId>DoTan.CreepJoinerFreeStyle</packageId>
+	
+	<supportedVersions>
+		<li>1.6</li>
+		<li>1.7</li>
+	</supportedVersions>
+	
+  	<modDependencies>
+		<li>
+			<packageId>Ludeon.RimWorld.Anomaly</packageId>
+			<displayName>Anomaly</displayName>
+		</li>
+	</modDependencies>
+	
+	<loadAfter>
+		<li>Ludeon.RimWorld.Anomaly</li>
+	</loadAfter>
+	
+	<description>Gives Anomaly creepjoiners more varied appearances by removing forced head shapes, hairstyles, beard filters and custom body graphics where applicable. Leaves other mods’ custom creepjoiner forms alone.
+
+Anomaly의 크립조이너에 적용되는 머리 모양, 헤어스타일, 수염 제한과 전용 체형 그래픽을 해제합니다. 다른 모드에서 추가한 크립조이너 유형은 그대로 유지합니다.</description>
+</ModMetaData>
